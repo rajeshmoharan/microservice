@@ -1,0 +1,12 @@
+-- INSERT INTO orders (total_price, order_status) VALUES (100, 'PENDING'),
+--     (200, 'PENDING'),
+--     (300, 'DELIVERED'),
+--     (400, 'CANCELLED'),
+--     (500, 'CONFIRMED');
+--
+--
+-- INSERT INTO order_items (order_id, product_id, quantity) VALUES (1, 101, 2),
+--     (1, 102, 2),
+--     (1, 103, 1),
+--     (2, 104, 1),
+--     (2, 105, 1);

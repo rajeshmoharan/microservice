@@ -1,0 +1,2 @@
+package org.rajesh.inventeryservice.dto;public class OrderRequestItemDto {
+}
